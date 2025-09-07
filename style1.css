@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+*{
+    box-sizing: border-box;
+}
+.title{
+    text-align: center;
+}
+.container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.rw{
+    width: 80%; 
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+}
+.bow{
+    width: 30%;
+    margin: 10px;
+    position: relative;
+}
+.image{
+    width: 100%;
+    height: 40vh;
+}
+.box-content{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    opacity: 0;
+    z-index: 2;
+    transition: all 0.6s ease-in-out;
+}
+.bow:hover .box-content{
+    opacity: 1;
+    top: 50%;
+}
+.bow:hover::after{
+    opacity: 1;
+}
+.bow::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(22, 21, 21, 0.525);
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+button{
+    padding: 7px 17px;
+    background-color: rgba(47, 46, 46, 0.874);
+    color: aliceblue;
+    border-radius: 5px;
+}
+.box-content h2{
+    color: rgb(253, 253, 253);
+    font-size: 17px;
+}
